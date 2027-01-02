@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Apricityx' GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 988, Total Commits in 2027 : 4521, Total PRs: 43, Total Issues: 975, Contributed to (last year): 22</desc>
+        <desc id="descId">Total Stars Earned: 994, Total Commits in 2027 : 4525, Total PRs: 43, Total Issues: 986, Contributed to (last year): 22</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 63.475424751650806;
+        stroke-dashoffset: 63.381712532169544;
       }
     }
 
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >988</text>
+      >994</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >975</text>
+      >986</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
